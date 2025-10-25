@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AI Redirector",
+  "version": "2.0",
+  "description": "Redirect all websites to your favorite AI assistant (ChatGPT, Gemini, Claude, etc.)",
+  "permissions": ["storage", "declarativeNetRequest", "declarativeNetRequestWithHostAccess", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.jpg"
+  },
+  "icons": {
+    "128": "icon.jpg"
+  }
+}
